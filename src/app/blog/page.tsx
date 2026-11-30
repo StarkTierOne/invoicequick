@@ -24,6 +24,12 @@ export const metadata: Metadata = {
 // now costs a slightly less-tuned excerpt instead of an invisible post.
 const curated = [
   {
+    slug: "overdue-invoice-email",
+    title: "Overdue Invoice Email: Payment Reminder Templates That Actually Get Paid (2026)",
+    excerpt:
+      "Exactly what to write when an invoice is past due: a timing sequence from the friendly pre-due reminder through the firm follow-up to the final notice, with subject lines and email wording you can copy, what to include in each message, when to mention late fees, and how to prevent late payments in the first place.",
+  },
+  {
     slug: "pdf-invoice-template",
     title: "PDF Invoice Template: Free, Fillable & How to Make One (2026)",
     excerpt:

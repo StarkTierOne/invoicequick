@@ -6,6 +6,37 @@ import { articles } from "@/lib/blog-articles";
 import { publishedAt } from "@/lib/blog-published-at";
 import { getTradeByGuideSlug } from "@/lib/invoice-template-trades";
 
+const keywordSets = new Map<string, Set<string>>();
+function getKeywords(slug: string): Set<string> {
+  let set = keywordSets.get(slug);
+  if (!set) {
+    set = new Set(
+      (articles[slug]?.keywords ?? "")
+        .toLowerCase()
+        .split(",")
+        .map((k) => k.trim())
+        .filter(Boolean),
+    );
+    keywordSets.set(slug, set);
+  }
+  return set;
+}
+
+function getRelatedArticles(slug: string, count = 3): { slug: string; title: string }[] {
+  const mine = getKeywords(slug);
+  if (mine.size === 0) return [];
+  const scored: { slug: string; title: string; score: number }[] = [];
+  for (const [other, art] of Object.entries(articles)) {
+    if (other === slug) continue;
+    const theirs = getKeywords(other);
+    let overlap = 0;
+    Array.from(mine).forEach((kw) => { if (theirs.has(kw)) overlap++; });
+    if (overlap > 0) scored.push({ slug: other, title: art.title, score: overlap });
+  }
+  scored.sort((a, b) => b.score - a.score);
+  return scored.slice(0, count);
+}
+
 const INLINE_LINK_RE = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 const BOLD_RE = /\*\*([^*]+)\*\*/g;
 // Italic content must start and end with a non-space, non-asterisk char, so a
@@ -130,6 +161,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   const canonical = `https://invoicequick-phi.vercel.app/blog/${slug}`;
   const published = publishedAt[slug];
+  const related = getRelatedArticles(slug);
 
   // If this guide is the long-form article behind a trade template page, the
   // end-of-post CTA becomes trade-specific: the reader gets the template built
@@ -356,6 +388,29 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         )}
       </article>
+
+      {/* Related Articles */}
+      {related.length > 0 && (
+        <section className="max-w-3xl mx-auto px-4 pb-16">
+          <h2 className="text-xl font-bold text-gray-900 mb-6">You Might Also Like</h2>
+          <div className="grid sm:grid-cols-3 gap-4">
+            {related.map((r) => (
+              <Link
+                key={r.slug}
+                href={`/blog/${r.slug}`}
+                className="group block rounded-xl border border-gray-200 bg-white p-5 hover:border-indigo-300 hover:shadow-md transition-all"
+              >
+                <h3 className="text-sm font-semibold text-gray-900 group-hover:text-indigo-700 leading-snug line-clamp-3">
+                  {r.title}
+                </h3>
+                <span className="mt-3 inline-block text-xs font-medium text-indigo-600">
+                  Read more &rarr;
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Footer */}
       <footer className="bg-gray-900 text-gray-400 py-10">
