@@ -24,6 +24,12 @@ export const metadata: Metadata = {
 // now costs a slightly less-tuned excerpt instead of an invisible post.
 const curated = [
   {
+    slug: "how-to-invoice-for-personal-training",
+    title: "How to Invoice for Personal Training & Fitness Coaching (Sessions, Packages & Cancellations, 2026)",
+    excerpt:
+      "Personal training is the trade where the product is invisible — an hour of expertise and accountability that leaves no artifact except how the client feels afterward. This guide covers per-session, prepaid-package, and monthly-unlimited billing, the cancellation policy that decides whether your calendar is worth anything, drawing down packages with sessions used and remaining, online coaching retainers, supplements and merchandise on their own taxable lines, gym floor fees, corporate wellness POs, and collecting via card-on-file autopay.",
+  },
+  {
     slug: "pdf-invoice-template",
     title: "PDF Invoice Template: Free, Fillable & How to Make One (2026)",
     excerpt:

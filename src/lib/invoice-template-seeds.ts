@@ -305,6 +305,15 @@ export const tradeSeeds: Record<string, TradeSeed> = {
       "Third-party costs — hosting / licences (at cost)",
     ],
   },
+  "personal-training": {
+    trade: "Personal Training",
+    items: [
+      "1:1 session — date, 60 min, session type",
+      "Prepaid package — _ sessions: _ used this period, _ remaining (expires _/_)",
+      "Late cancellation — date (per 24-hour policy)",
+      "Online coaching — custom programming, month of _",
+    ],
+  },
 };
 
 export function getTradeSeed(slug: string): TradeSeed | undefined {
