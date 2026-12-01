@@ -2296,6 +2296,92 @@ export const tradeTemplates: Record<string, TradeTemplate> = {
     guideSlug: "how-to-invoice-for-garage-door-repair",
     guideLabel: "How to invoice for garage door repair — springs, service calls, parts, openers and the safety test",
   },
+  "personal-training": {
+    slug: "personal-training",
+    trade: "Personal Training",
+    icon: "🏋️",
+    cluster: "professional",
+    metaTitle: "Free Personal Training Invoice Template — Sessions, Packages & No-Shows | InvoiceQuick",
+    metaDescription:
+      "A free personal training invoice template for personal trainers and fitness coaches. Itemize each session by date, type and duration, draw down a prepaid package, charge a late cancellation under your policy, and bill online coaching on its own line. Download a PDF. No sign-up.",
+    tagline:
+      "Built for personal trainers billing sessions, packages, and online coaching — with each workout, package balance, and cancellation fee on its own line.",
+    intro: [
+      "A personal training invoice bills for work that is almost entirely invisible. The client was there — they did the reps, they felt the burn — but no one else saw it happen, and the person paying (whether the client themselves, a spouse, or an employer's wellness program) has only the invoice to confirm what was delivered. That makes specificity the whole game. A line that says 'personal training — $600' asks someone to pay for a month they cannot reconstruct; eight lines that each name the date, the session type, and the duration ask nothing. And the more expensive the engagement, the more the detail matters, because a $200-a-session trainer whose invoice looks like a $40-a-session trainer is quietly asking why they cost five times as much.",
+      "The second thing that makes personal training different is that most revenue arrives before the work is done. A ten-session package sold in January is not January income — it is nine sessions you still owe, and the invoice is the only ledger showing how many are left. This template shows each session as a drawdown against the package with the remaining balance visible, bills a missed session only under a cancellation policy the client signed before they skipped it, separates online coaching from in-person work, and keeps supplements and merchandise on their own taxable lines away from the service. Each of those is a line, not a footnote, because each is where a training invoice gets questioned.",
+    ],
+    billingModel:
+      "Per-session at a flat rate, invoiced weekly or monthly in arrears for a client you are still building a relationship with; prepaid packages of 5, 10, or 20 sessions at a per-session discount, sold up front and drawn down on each invoice; a monthly unlimited or semi-unlimited retainer for clients training three or more times a week, billed in advance; semi-private and small-group sessions at a reduced per-person rate; and online coaching or custom programming at a flat monthly fee, billed in advance on the first of the month. Cancellation and no-show fees are billed at the rate the signed agreement states — full session, half session, or a flat fee — never at a rate decided after the fact. Corporate wellness sessions are billed per session or per block against a purchase order, usually at net 30.",
+    lineItems: [
+      {
+        description: "1:1 session — strength training, Tue 11/5, 60 min, Main Street Gym",
+        unit: "per session, at the agreed rate",
+        note: "Date, session type, duration, and location on every line. The client checking their credit card statement in February cannot reconstruct November from a lump sum.",
+      },
+      {
+        description: "Prepaid package — 10 sessions: 3 used this period, 5 of 10 remaining (expires 2/28)",
+        unit: "per package, drawn down per session",
+        note: "Show the balance and the expiration. A package with a visible countdown does not produce a 'how many do I have left?' text, and the expiration date on the invoice is harder to dispute than a verbal mention.",
+      },
+      {
+        description: "Late cancellation — Thu 11/7, cancelled 2 hrs before (24-hour policy, §3 of agreement)",
+        unit: "full or half session rate, per the signed agreement",
+        note: "Billable only under a policy the client agreed to in writing before the session. Cite the clause. A fee charged with no clause behind it is a request the client can decline.",
+      },
+      {
+        description: "No-show — Mon 11/11, session not attended, no cancellation received",
+        unit: "full session rate, per the signed agreement",
+        note: "Distinct from a late cancellation. The client did not cancel at all; the trainer showed up and the client did not. The signed agreement must cover both.",
+      },
+      {
+        description: "Semi-private session — 3 clients, Sat 11/9, 45 min (per-person rate)",
+        unit: "per person, per session",
+        note: "State which rate applies. A semi-private rate is lower per person and higher per hour for you, and the invoice should make clear which one the client is paying.",
+      },
+      {
+        description: "Online coaching — custom programming + weekly check-in, November 2026",
+        unit: "flat monthly fee, billed in advance",
+        note: "Name the month. Online coaching is a subscription, and the invoice that names its period is the one that does not get confused with last month's.",
+      },
+      {
+        description: "Nutrition supplements — protein powder, 2 × tubs, at cost (receipt attached)",
+        unit: "at cost, per item",
+        note: "Training services are usually not taxable; physical goods almost always are. Bill supplements on their own line, at cost, with the receipt, so the taxable item is never mixed into the service total.",
+      },
+      {
+        description: "Corporate wellness — Acme Corp, 4 × group sessions, PO #WEL-2026-041",
+        unit: "per session, at the contracted rate",
+        note: "The PO number, the company name, and the session dates are what corporate AP matches. Missing any one and the invoice comes back.",
+      },
+    ],
+    gotchas: [
+      "Sessions rolled into one line. 'Personal training — 8 sessions' asks the client to trust eight workouts they cannot reconstruct from a single number. When they think a session was shorter, or on a different day, the invoice has no answer.",
+      "A package billed as a lump sum with no drawdown. When the client stops at session six, there is no record of how many were used, and the refund conversation is a negotiation with no evidence.",
+      "A cancellation fee with no signed agreement behind it. The client refuses, is right to, and the trust that makes training work is damaged. The policy must be signed before the first session, and cited when charged.",
+      "Mixing supplements and merchandise into the service total. Physical goods are taxable in nearly every state; personal training services often are not. One combined total either overcharges the client on tax or underreports it to the state.",
+      "No expiration date on packages. A client who bought ten sessions two years ago and used three will expect seven sessions at the old rate. Put the expiration window on the purchase agreement and on every invoice that draws down the package.",
+    ],
+    faqs: [
+      {
+        q: "What should a personal training invoice include?",
+        a: "Your name or business name, certification credentials (e.g. NASM-CPT, ACE, CSCS), and contact details; the client's name and billing email or address; a unique invoice number and the invoice and due dates; one line per session with the date, session type (1:1, semi-private, group, or online), duration, and location; any prepaid package shown with sessions used this period and sessions remaining plus the expiration date; cancellation or no-show fees on their own lines with the agreement clause cited; online coaching or programming as a separate monthly line; supplements or merchandise on separate taxable lines at cost; the subtotal, any applicable sales tax on taxable items only, and the total due; and your payment terms and accepted methods. For corporate or employer-paid sessions, add the purchase order number, the program name, and the billing period.",
+      },
+      {
+        q: "How do I handle a prepaid package on an invoice?",
+        a: "Show it as a drawdown, not a lump charge. When the client buys a 10-session package, the purchase invoice shows the package price and the total sessions included. Each subsequent invoice lists the sessions used that period by date and type, the cumulative total used, and the sessions remaining, plus the package expiration date. This way the client always knows where they stand. If the client's package expires with unused sessions, your agreement — not the invoice — determines whether those sessions are forfeited, extended, or refunded. The invoice just shows the count.",
+      },
+      {
+        q: "Is personal training taxable?",
+        a: "In most US states, personal training is classified as a personal service and is exempt from sales tax. But there are exceptions — some states and localities do tax fitness services, and the rules can change depending on whether you train at a gym, at the client's home, or online. Physical goods you sell alongside training — supplements, resistance bands, meal plans sold as a product — are taxable in nearly every state. The safe move is to separate services and goods on the invoice so tax applies only to the taxable lines, and to check your state's current rules or ask a tax professional. If you are unsure, see [sales tax on invoices](/blog/sales-tax-on-invoices) for how to show it on the bill.",
+      },
+      {
+        q: "Should I charge for no-shows?",
+        a: "Yes, but only under a policy the client agreed to in writing before the first session. A no-show costs you a slot you could have sold to someone else, and a 24-hour cancellation policy is standard in the industry. The agreement should state the notice window (usually 24 hours), the fee (usually the full session rate for a no-show, half for a late cancellation), and how it is charged (billed on the next invoice or charged to the card on file). When you charge the fee, cite the clause on the invoice line. A no-show fee that appears without a signed policy behind it is a fee the client can refuse — and they will.",
+      },
+    ],
+    guideSlug: "how-to-invoice-for-personal-training",
+    guideLabel: "How to invoice for personal training — sessions, packages, cancellations, and online coaching",
+  },
 };
 
 /** Stable ordering for the hub grid and sitemap. */
