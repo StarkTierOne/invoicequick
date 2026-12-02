@@ -3,6 +3,7 @@ import Link from "next/link";
 import { tradeTemplates, tradeTemplateSlugs, tradeClusterGroups } from "@/lib/invoice-template-trades";
 import { tradeCards } from "@/lib/trade-cards";
 import { articles } from "@/lib/blog-articles";
+import Footer from "@/components/Footer";
 
 // The guide-only cards are billing *shapes* (hourly, recurring, independent
 // contractor) rather than trades — which is exactly what a visitor whose trade
@@ -314,12 +315,7 @@ export default function InvoiceTemplatePage() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-gray-900 text-gray-400 py-10">
-        <div className="max-w-6xl mx-auto px-4 text-center">
-          <p className="text-sm">&copy; {new Date().getFullYear()} InvoiceQuick. All rights reserved.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

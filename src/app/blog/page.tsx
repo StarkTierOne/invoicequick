@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { articles as articleMap } from "@/lib/blog-articles";
 import { publishedAt } from "@/lib/blog-published-at";
+import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Invoice Tips & Guides | InvoiceQuick Blog",
@@ -699,12 +700,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-gray-900 text-gray-400 py-10">
-        <div className="max-w-6xl mx-auto px-4 text-center">
-          <p className="text-sm">&copy; {new Date().getFullYear()} InvoiceQuick. All rights reserved.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
