@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles } from "@/lib/blog-articles";
+import Footer from "@/components/Footer";
 import {
   tradeTemplates,
   tradeTemplateSlugs,
@@ -316,12 +317,7 @@ export default async function TradeInvoiceTemplatePage({ params }: Props) {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-gray-900 text-gray-400 py-10">
-        <div className="max-w-6xl mx-auto px-4 text-center">
-          <p className="text-sm">&copy; {new Date().getFullYear()} InvoiceQuick. All rights reserved.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
