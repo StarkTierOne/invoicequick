@@ -68,4 +68,5 @@ export const tradeCards: TradeCard[] = [
   { icon: "🔁", trade: "Recurring Services", guide: "how-to-invoice-for-recurring-services" },
   { icon: "🧾", trade: "Independent Contractors", guide: "how-to-invoice-as-an-independent-contractor" },
   { icon: "⏱️", trade: "Hourly Work", guide: "how-to-invoice-for-hourly-work" },
+  { icon: "💪", trade: "Personal Training", guide: "how-to-invoice-for-personal-training" },
 ];

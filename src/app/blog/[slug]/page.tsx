@@ -241,7 +241,19 @@ export default async function BlogPostPage({ params }: Props) {
             &larr; Back to Blog
           </Link>
         </div>
-        <h1 className="text-4xl font-extrabold tracking-tight text-gray-900 mb-8">{article.title}</h1>
+        <h1 className="text-4xl font-extrabold tracking-tight text-gray-900 mb-3">{article.title}</h1>
+        {published && (
+          <p className="text-sm text-gray-500 mb-8">
+            Published{" "}
+            <time dateTime={published}>
+              {new Date(published + "T12:00:00").toLocaleDateString("en-US", {
+                year: "numeric",
+                month: "long",
+                day: "numeric",
+              })}
+            </time>
+          </p>
+        )}
         <div className="prose prose-lg max-w-none">
           {article.body.map((paragraph, i) => {
             const node = paragraph.startsWith("## ") ? (
