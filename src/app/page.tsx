@@ -350,7 +350,7 @@ function InvoicePreview() {
 //   https://www.waveapps.com/pricing
 //   https://www.paypal.com/us/business/paypal-business-fees
 const COMPETITOR_PRICING = {
-  verifiedOn: "November 2026",
+  verifiedOn: "December 2026",
   // FreshBooks Lite / Plus / Premium regular monthly prices (the page shows an
   // 80%-off first-four-months promo with these struck through).
   freshBooksLiteMonthly: 23,
