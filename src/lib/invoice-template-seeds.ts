@@ -305,6 +305,16 @@ export const tradeSeeds: Record<string, TradeSeed> = {
       "Third-party costs — hosting / licences (at cost)",
     ],
   },
+  "tree-service": {
+    trade: "Tree Service",
+    items: [
+      "Tree removal — species, diameter, height, location",
+      "Tree trimming / pruning — species, work described",
+      "Stump grinding — diameter, depth, qty",
+      "Debris removal and haul-away — loads",
+      "Crane or lift rental — hours",
+    ],
+  },
 };
 
 export function getTradeSeed(slug: string): TradeSeed | undefined {
