@@ -403,9 +403,9 @@ const curated = [
   },
   {
     slug: "invoice-number-format-best-practices",
-    title: "Invoice Number Format Best Practices for Small Businesses",
+    title: "Invoice Number Format Best Practices: How to Number Invoices the Right Way (2026)",
     excerpt:
-      "A consistent invoice numbering system is essential for bookkeeping, tax filing, and audit readiness. Yet many freelancers start with random numbers or reset their count every January, creating confusion and potential legal problems down the road. The best invoice number formats are sequential, unique, and easy to reference. Common approaches include simple sequential numbers (INV-001, INV-002), date-based prefixes (2025-001, 2025-002), and client-code prefixes (ACME-001, ACME-002). Each has trade-offs: sequential is simple but reveals your invoice volume to clients; date-based keeps things organized by year but can create gaps if you skip months; client-based makes it easy to filter invoices by account but requires more setup. Whatever format you choose, follow these rules: never reuse an invoice number, never leave gaps unexplained (tax authorities may ask), always increment in order, and store a record of every number issued. If you use InvoiceQuick, the system automatically assigns sequential invoice numbers for you, so you never have to worry about duplicates or formatting inconsistencies. You can also customize the prefix to match your business naming conventions. A clean numbering system saves hours during tax season and makes you look professional when clients request past invoices.",
+      "The invoice number is the one field that ties your invoice to the payment that settles it, the email thread that discussed it, and the line on your tax return. This guide covers the four common formats — plain sequential, date-prefixed, client-code and hybrid — with the real trade-offs of each, how to pick, why zero-padding matters, what to do about voids and corrections, the year-reset trap that creates duplicates, numbering across service lines, what accounts-payable systems handle well, and how tax authorities expect your sequence to look. The one non-negotiable rule: every number must be unique across the entire life of your business.",
   },
   {
     slug: "how-to-send-invoice-via-email",

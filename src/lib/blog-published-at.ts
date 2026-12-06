@@ -64,7 +64,7 @@ export const publishedAt: Record<string, string> = {
   "how-to-calculate-late-fees": "2026-04-13",
   "invoice-vs-receipt": "2026-04-13",
   "how-to-write-payment-terms-on-invoice": "2026-04-13",
-  "invoice-number-format-best-practices": "2026-04-13",
+  "invoice-number-format-best-practices": "2026-12-06",
   "how-to-send-invoice-via-email": "2026-04-13",
   "self-employed-invoice-example": "2026-04-13",
   "free-invoice-template-for-freelancers": "2026-04-13",
