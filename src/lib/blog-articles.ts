@@ -4484,6 +4484,72 @@ export const articles: Record<
       },
     ],
   },
+  "how-to-invoice-for-personal-training": {
+    title: "How to Invoice for Personal Training (Template & Guide for 2026)",
+    description:
+      "How personal trainers, fitness coaches, and group fitness instructors should invoice: session packages vs single sessions, cancellation policies, program-design fees, gym-to-independent transitions, online coaching add-ons, and the tax and liability details that belong on a training invoice.",
+    keywords:
+      "personal training invoice, personal trainer invoice template, how to invoice for personal training, fitness invoice, gym trainer invoice, personal training billing, fitness coach invoice template, group fitness invoice, online personal training invoice, personal trainer payment, session package invoice, personal training cancellation policy invoice, fitness business invoice, independent personal trainer invoice",
+    body: [
+      "Personal training is a session-based business with a package problem. Most trainers sell blocks of sessions — 10, 20, or 30 at a time — and billing the block as one line creates a bookkeeping gap that grows for weeks: neither you nor the client knows how many sessions remain, which ones were used, and when the package expires. The client thinks they have sessions left; you think they have already used them. The argument happens exactly when the balance hits zero, which is exactly the wrong time to have it, because the client is deciding whether to renew.",
+      "The fix is an invoice that acts as a ledger. Each billing period shows the sessions included, the sessions used (with dates), the sessions remaining, and when they expire. The client can check every line against their calendar. When the package is running low, the invoice tells them before you have to, which is the conversation that sells the next one.",
+      "## What a Personal Training Invoice Should Include",
+      "Your business name, contact details, and any relevant certification (NASM-CPT, ACE, ISSA, NSCA-CSCS, or your state registration if required). The client's name and contact details. A unique invoice number. The billing period or session dates covered. Itemized lines separating session fees from program design, assessments, cancellation charges, and any add-ons. Subtotal, tax if your state taxes personal training services, and total. Payment terms and accepted payment methods.",
+      "## How Personal Training Is Priced",
+      "Four billing shapes cover most of the market. **Single sessions** at a per-session rate — simple and common for new clients who have not committed to a package. **Prepaid session packages** (5, 10, 20, or more sessions at a discounted per-session rate) with an expiration window, typically 60 to 90 days per 10 sessions. **Monthly memberships or retainers** billed on a fixed date for a set number of sessions per month, with unused sessions either expiring or rolling over one period. And **program design or assessment fees** charged separately for the initial consultation, body composition testing, movement screening, and the written training plan. Online coaching — programming delivered through an app, with check-ins by video or message — is priced as a monthly subscription rather than per session and invoiced separately from in-person work.",
+      "## The Lines That Belong on a Personal Training Invoice",
+      "**1:1 session — date, duration, location.** Each session is its own line with the date, so the client can check it against their own calendar. If you train at the client's home or a rented studio rather than a gym floor, include the location — it matters for the travel charge.",
+      "**Prepaid package — sessions included, sessions used this period, sessions remaining, expiration date.** This is the line that prevents the 'I thought I had sessions left' conversation. Show all four numbers on every invoice.",
+      "**Late cancellation or no-show — date, per policy.** A session cancelled inside the cancellation window (24 hours is standard) or a no-show is billable only if the cancellation policy existed in writing before the charge, was acknowledged by the client at sign-up, and is stated on the invoice. Without the written policy, the charge is a dispute.",
+      "**Program design — initial assessment and custom training plan.** Many trainers include the assessment in the first session and never charge for the plan they spent two hours writing. If programming is part of your value, bill it as its own line. If it is included in a package, say so — 'included with 20-session package' — so the client sees the value.",
+      "**Body composition or fitness assessment — method, date.** InBody scans, skinfold measurements, VO2 max tests, or movement screens. If the assessment is periodic (every 8–12 weeks), the cadence should be in the original agreement and the date on the invoice.",
+      "**Online coaching — month, includes programming, check-ins, app access.** A flat monthly fee billed in advance, separate from any in-person sessions. Name what it covers so the client knows where in-person training ends and remote programming begins.",
+      "**Travel or location surcharge — per session or per trip.** If you travel to the client's home, office, or a park rather than training at your own facility, the travel charge belongs on its own line with the distance or the reason. Folding it into the session rate hides it until you stop traveling and the client wonders why the price dropped.",
+      "**Equipment or facility rental — if applicable.** Some independent trainers rent gym space by the hour or session. If you pass that cost through, it is its own line at cost, not buried in the session rate.",
+      "## Cancellation Policies: The Line That Pays for Itself",
+      "A personal training business is a calendar business — a cancelled session is a slot you cannot resell, and an hour of your day that earns nothing. The cancellation policy is the most important paragraph in your client agreement and the most important line on a disputed invoice.",
+      "The industry standard is a 24-hour cancellation window: cancel more than 24 hours in advance, no charge; cancel inside 24 hours or no-show, the session is charged in full. Some trainers offer a one-time waiver per package as goodwill. Whatever your policy, it must be **written in the client agreement, acknowledged by the client at sign-up, and stated on the invoice when it is applied.** A cancellation charge that first appears on an invoice without a written policy behind it is a charge the client will refuse to pay, and they are right to.",
+      "On the invoice, the line reads: 'Late cancellation — 11/14, cancelled at 7:12 am for 10:00 am session (per 24-hour cancellation policy, agreement signed 9/1).' That level of detail looks like overkill until the client disputes it, at which point it is the only thing that settles the dispute in your favor.",
+      "## Transitioning from Gym Employee to Independent Trainer",
+      "If you trained at a gym as an employee or a 1099 contractor and are going independent, the invoicing shift matters. As an employee, the gym handled billing and you received a paycheck or a split. As an independent trainer, you bill the client directly, collect the payment yourself, and are responsible for your own taxes (including quarterly estimated payments — see [quarterly estimated taxes for freelancers](/blog/quarterly-estimated-taxes-freelancers)).",
+      "Your invoice now needs to carry your own business name rather than the gym's, your own certification numbers, your own liability insurance reference, and your own cancellation and payment policies. If you rent space at a gym or studio, the rental fee is a business expense you deduct, not a line on the client's invoice — unless your agreement with the client explicitly passes it through.",
+      "For the tax side: as an independent trainer, you are self-employed. Track every dollar of income by sending a numbered invoice for every payment (this is exactly what InvoiceQuick does, free), set aside 25–30% of each payment for taxes, and keep records of deductible expenses like equipment, continuing education, insurance, and facility rental. The full breakdown is in [how to track freelance income and expenses](/blog/how-to-track-freelance-income-and-expenses) and [freelance tax deductions you're missing](/blog/freelance-tax-deductions-youre-missing).",
+      "## Common Personal Training Invoice Mistakes",
+      "**One line for the whole package.** 'Personal training — 10 sessions — $800' tells the client nothing about which sessions were used, when they expire, or how many remain. It is the invoice equivalent of losing track of the count.",
+      "**No cancellation policy on the invoice.** You charged for a no-show, the client disputes it, and you have no written policy to point at. The charge is unenforceable.",
+      "**Giving away program design.** A written training plan takes real time and expertise. If you do not bill it, the client does not know it has value, and when they leave they take the plan to the next trainer without a second thought. Bill it or visibly include it.",
+      "**No session dates.** An invoice that says '8 sessions in November' cannot be checked against either calendar. Date every session.",
+      "**Mixing in-person and online coaching on one line.** They are different services, often at different price points, and bundling them makes it impossible for the client to see what each costs — which matters when they want to drop one and keep the other.",
+      "**No expiration date on packages.** A client who bought 10 sessions two years ago will expect to use them. Without a written expiration on the invoice and the agreement, you have no basis to refuse.",
+      "## Getting Paid as an Independent Trainer",
+      "Most personal training clients pay by card, Venmo, Zelle, or bank transfer. Whichever method you use, still send a numbered invoice for every payment — it is what ties the payment to the work, backs up your income records, and gives you a clean paper trail for taxes. For the full picture on payment methods, fees, and what to watch for, see [how to accept payment as a freelancer](/blog/how-to-accept-payment-as-a-freelancer).",
+      "If a client's payment is overdue, start with a polite follow-up referencing the invoice number and the session dates — most late payments from training clients are disorganization, not intent. If the client has sessions remaining in a prepaid package, do not deliver more sessions until the balance is paid; the package agreement should state this. For the full follow-up sequence, see [invoice payment reminder email templates](/blog/invoice-payment-reminder-email-templates).",
+      "## How InvoiceQuick Handles Personal Training Invoices",
+      "InvoiceQuick lets you build a personal training invoice in about 60 seconds. The [invoice builder](/create?trade=personal-training) opens with session, package, cancellation, and program-design lines already listed — replace the placeholders with your dates, counts, and rates, and the totals calculate as you type. Download a clean PDF with no watermark, free, no sign-up. If you invoice regularly and want your numbering tracked, templates saved, and a record of every invoice, create a free account — it is optional and takes a moment.",
+    ],
+    faqs: [
+      {
+        q: "What should a personal training invoice include?",
+        a: "Your business name, contact details, and certification (NASM, ACE, ISSA, NSCA, etc.). The client's details. A unique invoice number. The billing period or specific session dates. Itemized lines for each session, package drawdown, cancellation charges, program design, and any add-ons like online coaching or assessments. Subtotal, tax if applicable, total, and payment terms.",
+      },
+      {
+        q: "How do I bill for a prepaid session package?",
+        a: "Show the package as a drawdown on every invoice: sessions included, sessions used this period (with dates), sessions remaining, and the expiration date. This prevents the most common personal training billing dispute, which is a disagreement over how many sessions are left. Bill the package up front or in installments, and show each installment as its own invoice.",
+      },
+      {
+        q: "Can I charge for a cancelled personal training session?",
+        a: "Yes, if you have a written cancellation policy the client agreed to before the charge. The industry standard is a 24-hour cancellation window: cancel inside 24 hours or no-show, the session is charged in full. The policy must be in the signed client agreement, and the invoice line should reference the policy, the cancellation time, and the session time.",
+      },
+      {
+        q: "Should I charge separately for program design?",
+        a: "If a custom training plan takes meaningful time to write, it has value and deserves its own line — many trainers charge $100–$300 for an initial assessment and program design. If you include it in a package, say so visibly ('included with 20-session package') so the client sees what they are getting. Giving it away silently teaches the client it is free, and they will take it to the next trainer without thinking twice.",
+      },
+      {
+        q: "How do I invoice for online personal training or coaching?",
+        a: "Bill it as a flat monthly fee, in advance, on its own line — separate from any in-person sessions. Name what the monthly fee covers: programming, check-ins, app access, video reviews, or whatever your offering includes. If a client does both in-person and online, the two should be clearly separated on the invoice so either can be changed independently.",
+      },
+    ],
+  },
 };
 
 // Slug → headline for the per-post Open Graph card
