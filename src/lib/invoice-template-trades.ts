@@ -2296,6 +2296,93 @@ export const tradeTemplates: Record<string, TradeTemplate> = {
     guideSlug: "how-to-invoice-for-garage-door-repair",
     guideLabel: "How to invoice for garage door repair — springs, service calls, parts, openers and the safety test",
   },
+  "personal-training": {
+    slug: "personal-training",
+    trade: "Personal Training",
+    icon: "🏋️",
+    cluster: "professional",
+    metaTitle: "Free Personal Training Invoice Template — Sessions, Packages & Cancellations | InvoiceQuick",
+    metaDescription:
+      "A free personal training invoice template for independent trainers and fitness coaches. Bill single sessions, draw down prepaid packages, charge cancellations against a written policy, and separate program design from session fees. Download a PDF. No sign-up.",
+    tagline:
+      "Built for personal trainers and fitness coaches billing sessions, prepaid packages, cancellations, and program design — each on its own line so neither you nor the client loses count.",
+    intro: [
+      "Personal training invoices go wrong in one specific way: the count gets lost. A client buys a 10-session package, uses seven, forgets about two, disputes the expiration of the last one, and the whole relationship turns on a number neither side wrote down clearly. The invoice that prevents this is one that works like a ledger — sessions included, sessions used this period (with dates), sessions remaining, expiration date — updated every billing cycle so the client can check every line against their own calendar. When the package is running low, the invoice tells them before you have to, which is the conversation that sells the next one rather than ends the relationship.",
+      "The second problem is giving work away without realizing it. A written training program, an initial assessment, a body composition test, and a cancellation-policy enforcement are all real value that many trainers deliver for free because they never put them on a line. If a service does not appear on the invoice, the client does not know it has value. This template separates sessions from program design, assessments from session fees, and cancellation charges from goodwill — so every piece of work you deliver is visible, priced, and paid for.",
+    ],
+    billingModel:
+      "Single sessions at a per-session rate for uncommitted clients. Prepaid packages of 5, 10, or 20 sessions at a discounted rate, with an expiration window (typically 60–90 days per 10 sessions). Monthly retainers for a set number of sessions per month, billed on a fixed date. Program design and initial assessments charged as a separate flat fee. Online coaching billed as a flat monthly subscription. Cancellations inside a 24-hour window charged at the full session rate against a written policy.",
+    lineItems: [
+      {
+        description: "1:1 training session — 11/4, 60 min, home gym",
+        unit: "per session",
+        note: "Date and location on every session line. A session with no date cannot be checked against a calendar.",
+      },
+      {
+        description: "Prepaid package — 10 sessions: 4 used this period (11/4, 11/7, 11/11, 11/14), 3 remaining, expires 12/31",
+        unit: "drawdown per billing period",
+        note: "Show sessions included, used (with dates), remaining, and expiration on every invoice. This is the line that prevents the most common training dispute.",
+      },
+      {
+        description: "Late cancellation — 11/9, cancelled 6:45 am for 8:00 am session (per 24-hr policy, agreement signed 9/1)",
+        unit: "per occurrence, full session rate",
+        note: "Reference the policy, the cancellation time, and the session time. A charge with no written policy behind it is a charge the client will refuse.",
+      },
+      {
+        description: "No-show — 11/16, session at 7:00 am, client did not arrive or respond (per no-show policy)",
+        unit: "per occurrence, full session rate",
+        note: "A no-show is a stronger charge than a late cancel. Document the time, the wait, and the policy.",
+      },
+      {
+        description: "Program design — initial assessment, movement screen, body composition, and 12-week training plan",
+        unit: "flat fee",
+        note: "If programming takes real time, bill it. If it is included in a package, say so visibly — 'included with 20-session package' — so the client sees the value.",
+      },
+      {
+        description: "Body composition assessment — InBody scan, 11/4",
+        unit: "per assessment",
+        note: "Name the method and date. Periodic assessments (every 8–12 weeks) should follow the cadence in the original agreement.",
+      },
+      {
+        description: "Online coaching — November, includes programming, weekly check-in, app access",
+        unit: "flat monthly fee, billed in advance",
+        note: "Separate from in-person sessions. Name what it covers so the boundary between in-person and remote is clear.",
+      },
+      {
+        description: "Travel surcharge — training at client's home, 12 mi round trip",
+        unit: "per session or per trip",
+        note: "If you travel to the client, bill the travel as its own line. Folding it into the session rate hides it until you stop traveling.",
+      },
+    ],
+    gotchas: [
+      "One line for the whole package with no session count. 'Personal training — 10 sessions — $800' tells the client nothing about which sessions were used, when they expire, or how many remain. Each invoice must be a ledger.",
+      "Cancellation charges with no written policy. A no-show fee the client never agreed to in writing is a fee they will not pay. The policy must predate the charge, be signed by the client, and be referenced on the invoice line.",
+      "Program design given away for free. A written training plan takes real expertise and time. If you do not bill it — or at least visibly include it — the client does not know it has value and will take it to the next trainer.",
+      "No session dates on the invoice. An invoice that says '8 sessions in November' cannot be checked against either calendar. Date every session.",
+      "Packages with no expiration date. A client who bought 10 sessions a year ago will expect to use them. Without a written expiration on the invoice and the agreement, you have no basis to refuse.",
+      "In-person and online coaching on one line. They are different services at different prices. Bundling them makes it impossible for the client to see what each costs, which matters when they want to drop one.",
+    ],
+    faqs: [
+      {
+        q: "What should a personal training invoice include?",
+        a: "Your business name, contact details, and certification (NASM, ACE, ISSA, NSCA, or equivalent). The client's details. A unique invoice number. The billing period or specific session dates. Itemized lines for each session or package drawdown, cancellation charges, program design, assessments, and any add-ons. Subtotal, tax if applicable, total, and payment terms.",
+      },
+      {
+        q: "How do I bill for a prepaid session package?",
+        a: "Show it as a drawdown on every invoice: sessions included, sessions used this period (with dates), sessions remaining, and the expiration date. This is the line that prevents the most common personal training billing dispute. Bill the package up front or in installments, and issue a separate invoice for each installment.",
+      },
+      {
+        q: "Can I charge for a cancelled personal training session?",
+        a: "Yes, if you have a written cancellation policy the client agreed to before the charge. The industry standard is a 24-hour window: cancel inside 24 hours or no-show, the session is charged in full. The policy must be in the signed client agreement, and the invoice line should reference the policy, the cancellation time, and the scheduled session time.",
+      },
+      {
+        q: "Should I charge separately for writing a training program?",
+        a: "If the program takes meaningful time, yes. Many trainers charge $100–$300 for an initial assessment and custom program. If you include it free with a large package, state it on the invoice — 'included with 20-session package' — so the client sees its value. Giving it away silently teaches the client it costs nothing.",
+      },
+    ],
+    guideSlug: "how-to-invoice-for-personal-training",
+    guideLabel: "How to invoice for personal training — sessions, packages, cancellations, and program design",
+  },
 };
 
 /** Stable ordering for the hub grid and sitemap. */
