@@ -296,6 +296,16 @@ export const tradeSeeds: Record<string, TradeSeed> = {
       "Labor warranty — _ days on labor; parts per manufacturer's warranty",
     ],
   },
+  "personal-training": {
+    trade: "Personal Training",
+    items: [
+      "1:1 session — 60 min, date, client name",
+      "Package — _ sessions: _ used this period, _ remaining",
+      "Late cancellation / no-show — date (per 24-hour policy)",
+      "Fitness assessment — initial / reassessment",
+      "Custom program design — _ weeks",
+    ],
+  },
   "web-development": {
     trade: "Web Development",
     items: [
