@@ -543,6 +543,45 @@ const factBar = [
   { value: "~60 sec", label: "To a finished PDF" },
 ];
 
+function FaqAccordion({ items }: { items: { question: string; answer: string }[] }) {
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const toggle = (i: number) => setOpenIndex(openIndex === i ? null : i);
+  return (
+    <div className="space-y-3">
+      {items.map((faq, i) => {
+        const isOpen = openIndex === i;
+        return (
+          <div key={faq.question} className="card !p-0 overflow-hidden">
+            <button
+              type="button"
+              onClick={() => toggle(i)}
+              aria-expanded={isOpen}
+              className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left hover:bg-gray-50 transition-colors"
+            >
+              <h3 className="font-semibold text-gray-900 text-sm sm:text-base">{faq.question}</h3>
+              <span
+                className={`shrink-0 text-gray-400 transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`}
+                aria-hidden="true"
+              >
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div
+              className={`grid transition-[grid-template-rows] duration-200 ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
+            >
+              <div className="overflow-hidden">
+                <p className="px-5 pb-4 text-gray-600 text-sm leading-relaxed">{faq.answer}</p>
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 const howItWorks = [
   { step: "1", title: "Fill In Details", desc: "Enter your business info, client details, and line items. Our smart form auto-calculates totals and tax." },
   { step: "2", title: "Watch It Fill In", desc: "The preview updates as you type. Totals, tax, and discounts calculate themselves, and your logo shows up on the PDF." },
@@ -1197,14 +1236,7 @@ export default function Home() {
       <section id="faq" className="max-w-4xl mx-auto px-4 py-20">
         <h2 className="text-3xl font-bold text-center mb-4">Frequently Asked Questions</h2>
         <p className="text-gray-600 text-center mb-12 max-w-xl mx-auto">Everything you need to know about InvoiceQuick.</p>
-        <div className="space-y-6">
-          {faqs.map((faq) => (
-            <div key={faq.question} className="card">
-              <h3 className="font-semibold text-gray-900 mb-2">{faq.question}</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">{faq.answer}</p>
-            </div>
-          ))}
-        </div>
+        <FaqAccordion items={faqs} />
       </section>
 
       {/* FAQ JSON-LD Schema */}
