@@ -20,6 +20,22 @@ function stripMarkdown(text: string): string {
   return text.replace(INLINE_LINK_RE, "$1").replace(BOLD_RE, "$1").replace(ITALIC_RE, "$1");
 }
 
+const STEP_HEADING_RE = /^## \d+\.\s+(.+)$/;
+
+function extractHowToSteps(body: string[]): { name: string; text: string }[] {
+  const steps: { name: string; text: string }[] = [];
+  for (let i = 0; i < body.length; i++) {
+    const match = body[i].match(STEP_HEADING_RE);
+    if (!match) continue;
+    const paras: string[] = [];
+    for (let j = i + 1; j < body.length && !body[j].startsWith("## "); j++) {
+      paras.push(body[j]);
+    }
+    steps.push({ name: match[1], text: paras.join(" ") });
+  }
+  return steps;
+}
+
 // Render *italic* spans within a plain (link-free, bold-free) text run.
 function renderItalic(text: string, keyBase: string): ReactNode[] {
   const nodes: ReactNode[] = [];
@@ -137,6 +153,7 @@ export default async function BlogPostPage({ params }: Props) {
   // instead of a generic blank invoice. Undefined for the other ~60 posts,
   // which keep the generic CTA below.
   const trade = getTradeByGuideSlug(slug);
+  const howToSteps = extractHowToSteps(article.body);
 
   // Place the mid-article CTA before the section heading nearest the body's
   // midpoint, excluding the opening heading. Skipped on short posts (<2 content
@@ -208,6 +225,29 @@ export default async function BlogPostPage({ params }: Props) {
                 "@type": "Question",
                 name: faq.q,
                 acceptedAnswer: { "@type": "Answer", text: stripMarkdown(faq.a) },
+              })),
+            }),
+          }}
+        />
+      )}
+
+      {/* HowTo Schema — emitted for articles with numbered step headings */}
+      {howToSteps.length >= 3 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "HowTo",
+              name: article.title,
+              description: stripMarkdown(article.description),
+              totalTime: "PT10M",
+              tool: { "@type": "HowToTool", name: "InvoiceQuick" },
+              step: howToSteps.map((s, i) => ({
+                "@type": "HowToStep",
+                position: i + 1,
+                name: s.name,
+                text: stripMarkdown(s.text),
               })),
             }),
           }}

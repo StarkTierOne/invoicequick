@@ -30,6 +30,12 @@ const curated = [
       "PDF is what clients and accounts teams want, but it is a poor place to keep your master copy. This guide covers exporting a clean PDF from Word, Excel and Google Sheets, building a fillable PDF with calculated totals (and why they only work in some readers), flattening before you send, file names, fonts and size, PDF/A, signatures, and the mistakes that get invoices sent back.",
   },
   {
+    slug: "how-to-invoice-for-personal-training",
+    title: "How to Invoice for Personal Training (Sessions, Packages, Cancellations & Online Coaching, 2026)",
+    excerpt:
+      "Session-based or package — and what happens to the no-show? This guide covers invoicing per session and in prepaid blocks, tracking used versus remaining sessions, enforcing cancellation fees, billing for online coaching and hybrid programs, handling sales tax on fitness services, and getting paid faster with autopay and payment links.",
+  },
+  {
     slug: "word-invoice-template",
     title: "Word Invoice Template: How to Make a Free One Step by Step (2026)",
     excerpt:
