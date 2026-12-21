@@ -24,6 +24,12 @@ export const metadata: Metadata = {
 // now costs a slightly less-tuned excerpt instead of an invisible post.
 const curated = [
   {
+    slug: "how-to-invoice-for-personal-training",
+    title: "How to Invoice for Personal Training (Packages, No-Shows & Group Sessions, 2026)",
+    excerpt:
+      "Personal training is one of the few businesses where the client usually pays before the session exists. This guide covers per-session, package, and monthly billing models, the cancellation and no-show policy that protects your calendar, the prepaid-package accounting trap, group and semi-private sessions, online coaching, in-home travel charges, the sales-tax rules that catch fitness pros, and why card-on-file autopay is the single biggest lever on getting paid.",
+  },
+  {
     slug: "pdf-invoice-template",
     title: "PDF Invoice Template: Free, Fillable & How to Make One (2026)",
     excerpt:
