@@ -523,6 +523,10 @@ const faqs = [
     question: "How do I track my freelance income and expenses?",
     answer: "You don't need accounting software to start — you need a simple system you'll actually follow: open a separate business bank account so business and personal money never mix, record every dollar of income (easiest if you send a numbered invoice for every payment, so it ties out against your 1099s), categorize expenses from your business-account statement, keep receipts in one folder, and set aside 25–30% of each payment for taxes. The whole routine takes about fifteen minutes a week and replaces the year-end scramble. A spreadsheet is fine until your volume grows. The hardest part to get right is the income side, which is exactly what InvoiceQuick handles — a complete, ordered record of what every client paid, free with no sign-up. See our full guide on how to track freelance income and expenses.",
   },
+  {
+    question: "Can I create an invoice on my phone?",
+    answer: "Yes. InvoiceQuick runs entirely in your browser, so it works on any phone or tablet — iPhone, Android, iPad — without installing an app. Open the invoice creator, fill in your details, and download the PDF right from your phone. The layout adjusts to your screen, and the PDF that comes out is the same clean, professional document you would get on a laptop. If you start on your phone and want to finish on a computer later, the draft is saved on the device you started on, so you can pick it up there. No app download, no account, no extra step.",
+  },
 ];
 
 const features = [
@@ -1319,6 +1323,29 @@ export default function Home() {
                 description: "Everything in Pro plus team access for 5 users, API access, Zapier integration, and advanced reporting."
               }
             ]
+          }),
+        }}
+      />
+
+      {/* Trade Template ItemList Schema — helps Google surface the trade grid
+          as a structured list for "[trade] invoice template" queries */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: "Invoice Templates by Trade",
+            description: "Free invoice templates with pre-filled line items for over 25 trades and professions.",
+            numberOfItems: tradeCards.filter((t) => t.tmpl).length,
+            itemListElement: tradeCards
+              .filter((t) => t.tmpl)
+              .map((t, i) => ({
+                "@type": "ListItem",
+                position: i + 1,
+                name: `${t.trade} Invoice Template`,
+                url: `https://invoicequick-phi.vercel.app/invoice-template/${t.tmpl}`,
+              })),
           }),
         }}
       />
