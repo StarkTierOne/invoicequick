@@ -138,6 +138,24 @@ export default async function BlogPostPage({ params }: Props) {
   // which keep the generic CTA below.
   const trade = getTradeByGuideSlug(slug);
 
+  const allSlugs = Object.keys(articles);
+  const currentKeywords = new Set(
+    article.keywords.toLowerCase().split(/,\s*/).map((k) => k.trim()).filter(Boolean),
+  );
+  const related = allSlugs
+    .filter((s) => s !== slug)
+    .map((s) => {
+      const a = articles[s];
+      const overlap = a.keywords
+        .toLowerCase()
+        .split(/,\s*/)
+        .filter((k) => currentKeywords.has(k.trim()))
+        .length;
+      return { slug: s, title: a.title, description: a.description, overlap };
+    })
+    .sort((a, b) => b.overlap - a.overlap)
+    .slice(0, 3);
+
   // Place the mid-article CTA before the section heading nearest the body's
   // midpoint, excluding the opening heading. Skipped on short posts (<2 content
   // headings), where the end-of-post CTA already sits within easy scroll reach.
@@ -356,6 +374,23 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         )}
       </article>
+
+      {/* Related Articles */}
+      {related.length > 0 && (
+        <section className="max-w-3xl mx-auto px-4 pb-16">
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">Related Articles</h2>
+          <div className="grid gap-4 sm:grid-cols-3">
+            {related.map((r) => (
+              <Link key={r.slug} href={`/blog/${r.slug}`} className="group block rounded-xl border border-gray-200 p-5 hover:border-indigo-300 hover:shadow-md transition-all">
+                <h3 className="text-base font-semibold text-gray-900 group-hover:text-indigo-600 transition-colors mb-2 line-clamp-2">
+                  {r.title}
+                </h3>
+                <p className="text-sm text-gray-500 line-clamp-2">{r.description.slice(0, 120)}...</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Footer */}
       <footer className="bg-gray-900 text-gray-400 py-10">
