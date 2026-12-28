@@ -9,6 +9,36 @@ import { tradeCards } from "@/lib/trade-cards";
 // Prose-free seed strings only — never import invoice-template-trades.ts here.
 import { getTradeSeed } from "@/lib/invoice-template-seeds";
 
+const FAQ_LINK_RE = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+
+function renderFaqInline(text: string): React.ReactNode {
+  const nodes: React.ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  FAQ_LINK_RE.lastIndex = 0;
+  while ((match = FAQ_LINK_RE.exec(text)) !== null) {
+    if (match.index > lastIndex) nodes.push(text.slice(lastIndex, match.index));
+    const href = match[2];
+    if (href.startsWith("/")) {
+      nodes.push(
+        <Link key={`faq-${match.index}`} href={href} className="text-indigo-600 hover:text-indigo-700 underline">
+          {match[1]}
+        </Link>,
+      );
+    } else {
+      nodes.push(
+        <a key={`faq-${match.index}`} href={href} className="text-indigo-600 hover:text-indigo-700 underline" target="_blank" rel="noopener noreferrer">
+          {match[1]}
+        </a>,
+      );
+    }
+    lastIndex = match.index + match[0].length;
+  }
+  if (lastIndex === 0) return text;
+  if (lastIndex < text.length) nodes.push(text.slice(lastIndex));
+  return nodes;
+}
+
 // The hero's primary action. A plain button asks the visitor to *navigate*; an
 // input asks them to *start*, and the one field it collects is the first field
 // the builder would have asked for anyway — so the click lands them on a form
@@ -485,7 +515,7 @@ const faqs = [
   },
   {
     question: "What payment terms should I put on my invoice?",
-    answer: "The most common payment terms for freelancers are Net 15 (payment due within 15 days) and Net 30 (payment due within 30 days). For new clients or large projects, consider requiring 50% upfront. You can also add a late fee policy, such as 1.5% per month on overdue balances. InvoiceQuick lets you add custom payment terms to every invoice.",
+    answer: "The most common payment terms for freelancers are [Net 15 or Net 30](/blog/net-30-payment-terms) (payment due within 15 or 30 days). For new clients or large projects, consider requiring [50% upfront](/blog/deposit-invoice-upfront-payment). You can also add a [late fee policy](/blog/how-to-calculate-late-fees), such as 1.5% per month on overdue balances. InvoiceQuick lets you add custom [payment terms](/blog/how-to-write-payment-terms-on-invoice) to every invoice.",
   },
   {
     question: "Can I add my logo and customize the invoice design?",
@@ -493,7 +523,7 @@ const faqs = [
   },
   {
     question: "What should I do if a client doesn't pay my invoice?",
-    answer: "Start with a polite follow-up email referencing the invoice number and due date — most late payments are oversights, not intentional. If there is no response after 3–5 days, send a firmer reminder that mentions your late fee policy. After two weeks, consider a phone call or direct message. For invoices over $5,000 or those ignored for 30+ days, a formal demand letter is appropriate. If a client refuses to pay, small claims court (typically for amounts under $10,000–$20,000 depending on your state) is a viable option that does not require a lawyer. Always keep all communication in writing.",
+    answer: "Start with a polite [follow-up email](/blog/invoice-payment-reminder-email-templates) referencing the invoice number and due date — most late payments are oversights, not intentional. If there is no response after 3–5 days, send a firmer reminder that mentions your [late fee policy](/blog/how-to-calculate-late-fees). After two weeks, consider a phone call or direct message. For invoices over $5,000 or those ignored for 30+ days, a formal demand letter is appropriate. Read our full [guide on what to do when a client won't pay](/blog/client-wont-pay-invoice) for the complete playbook, including small claims court options. Always keep all communication in writing.",
   },
   {
     question: "Is an invoice a legally binding document?",
@@ -501,7 +531,7 @@ const faqs = [
   },
   {
     question: "Do I need to include my tax ID or EIN on my invoice?",
-    answer: "For most US-based freelancers, no — you are not legally required to put your Social Security Number or EIN on every invoice. Clients collect your SSN or EIN via a W-9 form for their 1099 records, not through your invoice. Including your SSN on invoices is actually a security risk and best avoided. If you have an EIN (free to obtain from the IRS), you can include it to look more professional and make corporate clients' bookkeeping easier. Outside the US, rules differ: EU freelancers who are VAT-registered must include their VAT number on every invoice, and UK and Canadian invoices have similar requirements. If you invoice international clients, check the requirements for their country.",
+    answer: "For most US-based freelancers, no — you are not legally required to put your Social Security Number or EIN on every invoice. Clients collect your SSN or EIN via a W-9 form for their [1099 records](/blog/do-i-get-a-1099-as-a-freelancer), not through your invoice. Including your SSN on invoices is actually a security risk and best avoided — see our [SSN vs EIN guide](/blog/ssn-or-ein-on-invoice) for the full reasoning. If you have an EIN (free to obtain from the IRS), you can include it to look more professional and make corporate clients' bookkeeping easier. Outside the US, rules differ: EU freelancers who are VAT-registered must include their VAT number on every invoice, and UK and Canadian invoices have similar requirements. If you [invoice international clients](/blog/how-to-invoice-international-clients), check the requirements for their country.",
   },
   {
     question: "Do I get a 1099 for my freelance income?",
@@ -509,19 +539,19 @@ const faqs = [
   },
   {
     question: "Do I still need to send an invoice if my client pays me through PayPal, Venmo, or Zelle?",
-    answer: "Yes. The app moves the money, but it doesn't record what the money was for — an invoice does. A numbered, itemized invoice is what proves the work and the amount if a payment is disputed or reversed, and it's how you report and back up your income, since after the 2026 1099-K reversal most app payments no longer generate any IRS form at all. Send the invoice with your PayPal, Venmo, or Zelle details in the payment instructions, and ask clients to pay business payments as 'Goods & Services,' not 'Friends & Family,' so the payment keeps its buyer/seller protection and stays cleanly logged as business income. InvoiceQuick creates that record free in about a minute.",
+    answer: "Yes. The app moves the money, but it doesn't record what the money was for — an invoice does. A numbered, itemized invoice is what proves the work and the amount if a payment is disputed or reversed, and it's how you report and back up your income, since after the 2026 1099-K reversal most app payments no longer generate any IRS form at all. Send the invoice with your PayPal, Venmo, or Zelle details in the payment instructions, and ask clients to pay business payments as 'Goods & Services,' not 'Friends & Family,' so the payment keeps its buyer/seller protection and stays cleanly logged as business income. Read our full [guide on invoicing when paid through PayPal, Venmo, or Zelle](/blog/invoice-when-paid-through-paypal-venmo-zelle). InvoiceQuick creates that record free in about a minute.",
   },
   {
     question: "Do I need a business bank account to freelance?",
-    answer: "Legally, it depends on your structure. As a sole proprietor you are not required to have a separate business bank account — running freelance income through a personal account is allowed. If you have an LLC, keeping the LLC's money separate is effectively mandatory, because mixing business and personal funds can let a court pierce the corporate veil and strip away the liability protection you formed the LLC to get. Even when it is optional, a dedicated business account is worth it: it makes tax time faster, lowers your audit risk, and stops you from missing deductions — and many online business checking accounts are now free with no minimum balance. Whether or not you open one, the income side of clean books is sending a professional, numbered invoice for every payment, which is exactly what InvoiceQuick is for.",
+    answer: "Legally, it depends on your structure. As a sole proprietor you are not required to have a separate business bank account — running freelance income through a personal account is allowed. If you have an LLC, keeping the LLC's money separate is effectively mandatory, because mixing business and personal funds can let a court pierce the corporate veil and strip away the liability protection you formed the LLC to get. Even when it is optional, a dedicated business account is worth it: it makes tax time faster, lowers your audit risk, and stops you from missing deductions — and many online business checking accounts are now free with no minimum balance. Read our full [business bank account guide for freelancers](/blog/business-bank-account-for-freelancers) for how to choose one. Whether or not you open one, the income side of clean books is sending a professional, numbered invoice for every payment, which is exactly what InvoiceQuick is for.",
   },
   {
     question: "What can I write off as a freelancer?",
-    answer: "Any expense that's ordinary and necessary for your work is deductible, but the biggest savings are structural deductions most freelancers never claim: half of your self-employment tax, the Qualified Business Income (QBI) deduction (up to 23% of net business income for 2026), 100% of self-employed health insurance premiums, and retirement contributions through a SEP-IRA or Solo 401(k). On top of those, watch for the home office deduction, payment processor fees, software and subscriptions, the business share of your phone and internet, and mileage. The catch is proof — a deduction you can't document can be disallowed in an audit, so keep clean records: run business money through a dedicated account and send a numbered invoice for every payment so your income side is airtight. See our full freelancer tax-deductions checklist for the details.",
+    answer: "Any expense that's ordinary and necessary for your work is deductible, but the biggest savings are structural deductions most freelancers never claim: half of your self-employment tax, the Qualified Business Income (QBI) deduction (up to 23% of net business income for 2026), 100% of self-employed health insurance premiums, and retirement contributions through a SEP-IRA or Solo 401(k). On top of those, watch for the home office deduction, payment processor fees, software and subscriptions, the business share of your phone and internet, and mileage. The catch is proof — a deduction you can't document can be disallowed in an audit, so keep clean records: run business money through a dedicated account and send a numbered invoice for every payment so your income side is airtight. See our full [freelancer tax-deductions checklist](/blog/freelance-tax-deductions-youre-missing) for the details.",
   },
   {
     question: "How do I track my freelance income and expenses?",
-    answer: "You don't need accounting software to start — you need a simple system you'll actually follow: open a separate business bank account so business and personal money never mix, record every dollar of income (easiest if you send a numbered invoice for every payment, so it ties out against your 1099s), categorize expenses from your business-account statement, keep receipts in one folder, and set aside 25–30% of each payment for taxes. The whole routine takes about fifteen minutes a week and replaces the year-end scramble. A spreadsheet is fine until your volume grows. The hardest part to get right is the income side, which is exactly what InvoiceQuick handles — a complete, ordered record of what every client paid, free with no sign-up. See our full guide on how to track freelance income and expenses.",
+    answer: "You don't need accounting software to start — you need a simple system you'll actually follow: open a separate business bank account so business and personal money never mix, record every dollar of income (easiest if you send a numbered invoice for every payment, so it ties out against your 1099s), categorize expenses from your business-account statement, keep receipts in one folder, and set aside 25–30% of each payment for taxes. The whole routine takes about fifteen minutes a week and replaces the year-end scramble. A spreadsheet is fine until your volume grows. The hardest part to get right is the income side, which is exactly what InvoiceQuick handles — a complete, ordered record of what every client paid, free with no sign-up. See our full [guide on how to track freelance income and expenses](/blog/how-to-track-freelance-income-and-expenses).",
   },
 ];
 
@@ -1201,7 +1231,7 @@ export default function Home() {
           {faqs.map((faq) => (
             <div key={faq.question} className="card">
               <h3 className="font-semibold text-gray-900 mb-2">{faq.question}</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">{faq.answer}</p>
+              <p className="text-gray-600 text-sm leading-relaxed">{renderFaqInline(faq.answer)}</p>
             </div>
           ))}
         </div>
@@ -1219,7 +1249,7 @@ export default function Home() {
               name: faq.question,
               acceptedAnswer: {
                 "@type": "Answer",
-                text: faq.answer,
+                text: faq.answer.replace(FAQ_LINK_RE, "$1"),
               },
             })),
           }),
