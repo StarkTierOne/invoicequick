@@ -52,6 +52,7 @@ export const tradeCards: TradeCard[] = [
   { icon: "🔨", trade: "Subcontracting", tmpl: "subcontractor", guide: "how-to-invoice-as-a-subcontractor" },
   { icon: "📚", trade: "Tutoring & Test Prep", tmpl: "tutoring", guide: "how-to-invoice-for-tutoring" },
   { icon: "💼", trade: "Consulting", tmpl: "consulting", guide: "how-to-invoice-for-consulting" },
+  { icon: "🏋️", trade: "Personal Training", tmpl: "personal-training", guide: "how-to-invoice-for-personal-training" },
   { icon: "✏️", trade: "Graphic Design", tmpl: "graphic-design", guide: "invoice-template-graphic-designers" },
   { icon: "🐜", trade: "Pest Control", tmpl: "pest-control", guide: "how-to-invoice-for-pest-control" },
   { icon: "💦", trade: "Pressure Washing", tmpl: "pressure-washing", guide: "how-to-invoice-for-pressure-washing" },

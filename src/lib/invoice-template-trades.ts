@@ -1717,6 +1717,92 @@ export const tradeTemplates: Record<string, TradeTemplate> = {
     guideSlug: "how-to-invoice-for-consulting",
     guideLabel: "How to invoice for consulting — retainers, milestones, day rates, and purchase orders",
   },
+  "personal-training": {
+    slug: "personal-training",
+    trade: "Personal Training",
+    icon: "🏋️",
+    cluster: "professional",
+    metaTitle: "Free Personal Training Invoice Template — Sessions, Packages & No-Shows | InvoiceQuick",
+    metaDescription:
+      "A free personal training invoice template for independent trainers and fitness coaches. Bill per session or draw down a prepaid package, charge a late cancellation under your signed policy, itemize program design and assessments, and add travel or equipment fees. Download a PDF. No sign-up.",
+    tagline:
+      "Built for trainers billing a client who bought a package, with each session, the remaining balance, and any missed-session fee on its own line.",
+    intro: [
+      "A personal training invoice is read by someone deciding whether to keep training. That is the difference between this and almost every other service invoice: the client is not checking whether the work was done right — they were there, sweating through it. They are checking whether the money feels worth it, and the invoice is the moment they do the math. A line that says 'Personal training — $1,200' asks the client to feel good about a number. Five lines that say which sessions, which dates, how many of a prepaid package are left, and what the per-session cost actually worked out to give the client a reason to stay.",
+      "The second thing that makes personal training billing its own problem is that the money usually arrives before all the sessions exist. A ten-session package paid in October is not October income — it is nine sessions the trainer still owes, and the invoice is the ledger that proves how many are left. This template shows a package as a drawdown — sessions used, sessions remaining — rather than as a lump sum, bills a no-show or late cancellation only under a policy the client signed before it happened, separates program design and initial assessments from the per-session rate, and keeps equipment rental and travel on their own lines so the client can see exactly what each piece costs.",
+    ],
+    billingModel:
+      "Per-session at a flat session rate, invoiced after each session or in weekly or biweekly batches for clients on a regular schedule; prepaid packages of 5, 10, or 20 sessions at a per-session discount, sold up front and drawn down on each invoice; a monthly unlimited or semi-private membership at a flat fee; and program design or initial fitness assessments billed as a one-time fee, separate from the sessions themselves. Partner and small-group training is priced per person per session. Cancellation and no-show fees are billed at the rate the signed agreement states — full session, half session, or a flat fee — never at a rate decided after the missed session. Travel to a client's home or office is a stated per-visit fee or mileage charge on its own line.",
+    lineItems: [
+      {
+        description: "1:1 training session — Mon 10/7, 60 min — Alex",
+        unit: "per session, at the session rate",
+        note: "Date and duration on every line. The client cross-checks against their calendar; a batch line like '4 sessions' has no answer when they think one was shorter or on a different day.",
+      },
+      {
+        description: "Prepaid package — Strength Foundations, 10 sessions: 3 used this period, 7 of 10 remaining",
+        unit: "per package, drawn down per session",
+        note: "Show the balance, not just the charge. A package with a visible countdown does not produce a 'didn't I already pay for this?' dispute at session six.",
+      },
+      {
+        description: "Late cancellation — Wed 10/9, cancelled 2 hrs before (24-hour policy, §3 of agreement)",
+        unit: "full or half session rate, per the signed policy",
+        note: "Billable only under a policy the client agreed to in writing before the session. Cite the clause; a fee with no clause behind it starts a dispute, not a payment.",
+      },
+      {
+        description: "No-show — Fri 10/11, no contact within 15 min of session time (§3 of agreement)",
+        unit: "full session rate, per the signed policy",
+        note: "A no-show and a late cancel are different events. State which happened, the time window, and the policy section, so the invoice tells the full story.",
+      },
+      {
+        description: "Program design — initial fitness assessment, movement screen, and 4-week training plan",
+        unit: "flat fee, one-time",
+        note: "Separate from the per-session rate. Assessment and programming are skilled work the client benefits from even if they stop sessions; folding it into the first session's price undervalues it and makes the first invoice look expensive.",
+      },
+      {
+        description: "Partner session — Tue 10/8, 60 min — Alex & Jamie (per-person rate)",
+        unit: "per person, per session",
+        note: "State the per-person rate and both names. Each client should know what they are paying relative to a solo session.",
+      },
+      {
+        description: "Travel — in-home sessions, 3 visits × flat fee",
+        unit: "flat fee per visit",
+        note: "A stated per-visit fee, listed. Folding travel into a higher session rate makes the rate look wrong against your posted one.",
+      },
+      {
+        description: "Equipment rental — resistance bands and kettlebells, 1 month",
+        unit: "flat fee per period",
+        note: "Own line, not buried in the session rate. If the client trains at a gym some weeks, the equipment charge should not appear on those sessions.",
+      },
+    ],
+    gotchas: [
+      "Sessions rolled into one line. 'Personal training — 8 sessions' asks a client to trust eight sessions they can barely remember. When one felt shorter or the client thinks they were sick that day, the invoice has no answer.",
+      "A package billed as a lump sum and never drawn down. When the client stops at session four, nobody can show how many sessions were used, and the refund conversation becomes a negotiation instead of arithmetic.",
+      "A cancellation fee with no signed policy behind it. The client refuses, is right to, and the next invoice is read as a bill they need to audit. The policy must be signed before the first session, and cited when charged.",
+      "Program design folded into the first session. The client sees a first session that costs three times the rest and questions the whole arrangement, when really the assessment is a separate deliverable that happens to occur on the same day.",
+      "Travel and equipment buried in a higher per-session rate. The client compares your rate to the gym down the street and concludes you are overcharging, because the convenience fee that explains the difference is invisible.",
+    ],
+    faqs: [
+      {
+        q: "What should a personal training invoice include?",
+        a: "Your name or business name, address, contact details, and any relevant certification (NASM-CPT, ACE, ISSA or similar); the client's name and billing email; a unique invoice number and the invoice and due dates; one line per session with the client's name, date, duration, and the rate that applied; any prepaid package shown with sessions used this period and sessions remaining; cancellation or no-show fees on their own lines with the policy clause cited; program design or fitness assessments as a separate line item; partner or group sessions with the per-person rate stated; travel and equipment on their own lines at their stated cost; the subtotal, any applicable tax, and the total due; and your payment terms and accepted methods.",
+      },
+      {
+        q: "Should I charge per session or sell packages?",
+        a: "Both, for different clients. Per-session billing works for clients who train once or twice a week on an open-ended schedule and prefer to pay as they go. Packages — typically 5, 10, or 20 sessions at a per-session discount — work for clients who commit to a block and benefit from the lower rate. The package locks in revenue and reduces churn; the per-session option removes the barrier to starting. Offer both, make the per-session rate the anchor, and show the package savings as a line. Whichever you sell, invoice the sessions as they happen, with the drawdown visible, rather than invoicing the full package once and going quiet for two months.",
+      },
+      {
+        q: "How do I handle cancellations and no-shows?",
+        a: "With a written policy signed before the first session. The standard is a 24-hour cancellation window: cancel with more than 24 hours' notice and the session is rescheduled at no charge; cancel with less than 24 hours or no-show and the session is charged at the full rate (or half, or a flat fee — your call, but pick one and write it down). The policy goes in the client agreement, and the invoice cites the clause number when charging the fee. A fee that appears on an invoice with no policy behind it is a fee the client can refuse, and they will.",
+      },
+      {
+        q: "Do personal trainers need to charge sales tax?",
+        a: "It depends on your state. Most states exempt personal training from sales tax because it is a service, but some states (including Texas, New Mexico, Hawaii, and others) tax certain personal services or fitness services. If you sell physical goods — supplements, resistance bands, meal-plan booklets — those are almost always taxable. Check your state's department of revenue, and if personal training is taxable in your jurisdiction, show the tax on its own line with the rate and the tax authority named. When in doubt, a five-minute call to your state's tax office is free and definitive.",
+      },
+    ],
+    guideSlug: "how-to-invoice-for-personal-training",
+    guideLabel: "How to invoice for personal training — sessions, packages, cancellations, and assessments",
+  },
   "graphic-design": {
     slug: "graphic-design",
     trade: "Graphic Design",
