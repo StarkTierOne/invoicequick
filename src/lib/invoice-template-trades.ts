@@ -2296,6 +2296,81 @@ export const tradeTemplates: Record<string, TradeTemplate> = {
     guideSlug: "how-to-invoice-for-garage-door-repair",
     guideLabel: "How to invoice for garage door repair — springs, service calls, parts, openers and the safety test",
   },
+  "personal-training": {
+    slug: "personal-training",
+    trade: "Personal Training",
+    icon: "🏋️",
+    cluster: "professional",
+    metaTitle: "Free Personal Training Invoice Template — Fill In & Download PDF | InvoiceQuick",
+    metaDescription:
+      "A free personal training invoice template for trainers and fitness coaches. Bill per session, per package, or on a monthly retainer — itemize training, assessments, and cancellations, then download a PDF. No sign-up.",
+    tagline:
+      "Built for personal trainers, fitness coaches, and gym-based contractors billing per session, per package, or on retainer.",
+    intro: [
+      "Personal training invoices go wrong in one place more often than any other: the session count. A client who bought a ten-session package, used six, and sees an invoice for the remaining four will dispute it if they cannot trace each session to a date and a signature or check-in record. The fix is not a conversation about what was used — it is an invoice that lists the package, the sessions drawn against it, and the balance remaining, so the client can count for themselves.",
+      "The second issue is the cancellation line. Most trainers have a 24-hour cancellation policy, but the client who cancels at 6 AM for a 7 AM session and sees that session charged on the next invoice will push back unless the policy was on the original agreement and the invoice names the date and the window that was missed. This template carries both shapes: per-session billing with dates, and package drawdown with a running balance — plus a cancellation line that references the policy so the charge stands on its own.",
+    ],
+    billingModel:
+      "One-on-one training is billed per session (30, 45, or 60 minutes), as a prepaid package of sessions drawn down over time, or on a monthly retainer for a set number of sessions per week. Group classes are billed per class per participant or as a monthly membership. Program design and nutrition plans are billed as one-time flat fees. Assessments (body composition, movement screening, fitness testing) are billed per assessment.",
+    lineItems: [
+      {
+        description: "1-on-1 training session — 60 min",
+        unit: "per session",
+        note: "Put the date and the session length on every line. A session without a date is the one the client will question.",
+      },
+      {
+        description: "Package — 10 sessions purchased, sessions 4–6 used this period",
+        unit: "per package / drawdown",
+        note: "Name the package size, which sessions were used, and the remaining balance. The client should never have to ask how many are left.",
+      },
+      {
+        description: "Group training class — 4 participants, 45 min",
+        unit: "per class or per head",
+        note: "State the participant count. A gym or studio paying per head needs the number; a client paying a flat class rate still wants to see it.",
+      },
+      {
+        description: "Program design — 12-week training plan",
+        unit: "per plan",
+        note: "Bill the plan as its own line, not folded into sessions. Clients who see a session price jump will assume the rate went up.",
+      },
+      {
+        description: "Fitness assessment — body composition, movement screen",
+        unit: "per assessment",
+        note: "Assessments are a separate service. Folding them into session fees hides value you delivered and makes the session look overpriced.",
+      },
+      {
+        description: "Late cancellation — session date, cancelled within 24 hrs",
+        unit: "per session",
+        note: "Name the date, the cancellation time, and the policy window. A cancellation charge with no context is the most-disputed line in this trade.",
+      },
+      {
+        description: "No-show — session date",
+        unit: "per session",
+        note: "Same as a late cancellation but worse: note that the trainer was present and the client did not appear. Date and time are essential.",
+      },
+      {
+        description: "Monthly retainer — 3 sessions/week, billed monthly",
+        unit: "per month",
+        note: "State the sessions-per-week commitment. If unused sessions roll over, say so; if they expire, say that too — on the invoice, not just the contract.",
+      },
+    ],
+    gotchas: [
+      "Package sessions billed without a drawdown log. If the invoice says '10-session package' but doesn't list which sessions were used, the client has no way to verify the balance and will dispute it.",
+      "Cancellation charges with no policy reference. A line that says 'late cancellation — $X' without naming the date, the cancellation time, and the policy window will be challenged. The invoice must stand on its own.",
+      "Sessions billed without dates. An invoice that says '4 sessions' with no dates cannot be matched against the client's calendar. Every session line needs a date.",
+      "Program design or nutrition plans folded into session fees. The client does not know you delivered a separate service, and the inflated session rate looks like a price increase.",
+      "No-shows billed at the session rate without noting the trainer was present. The client will read it as a session that happened, then realize it did not, and question every other line.",
+    ],
+    faqs: [
+      { q: "What should a personal training invoice include?", a: "Your name or business name, contact details, and any certification numbers you carry (NASM, ACE, ISSA, etc.); the client's name; an invoice number and date; each session or service on its own line with the date, duration, and rate; any package drawdown showing the starting balance, sessions used, and sessions remaining; subtotal, tax if your state taxes personal training, and total; and payment terms. The session dates are the field personal training invoices most often omit, and they are the field clients most often ask about." },
+      { q: "Should I invoice per session or sell packages?", a: "Packages improve cash flow because the client pays in advance, and they reduce your invoicing overhead — one invoice per package instead of one per session. Per-session billing is simpler and suits clients who train irregularly. Many trainers offer both: packages for committed clients at a slight per-session discount, and a higher per-session rate for drop-ins. Whichever you choose, the invoice should show every session by date so the client can verify what they paid for." },
+      { q: "How do I handle late cancellations and no-shows on an invoice?", a: "Charge them according to your written cancellation policy, and name the policy on the invoice line. A good cancellation line reads: 'Late cancellation — 12/15, cancelled 5:30 AM for 7:00 AM session, within 24-hr policy window.' The date, the cancellation time, and the policy window are what make the charge defensible. Without all three, expect pushback." },
+      { q: "Do I charge sales tax on personal training?", a: "It depends on your state and sometimes your city. Many states do not tax personal training because they classify it as a professional service, but several do — New York, Texas, and Connecticut have specific rules. Some states tax gym memberships but not one-on-one training, or vice versa. Check your state's department of revenue; this template lets you set any tax rate or leave it at zero." },
+      { q: "How do I invoice for online or virtual training sessions?", a: "The same way as in-person sessions: list each session with the date, duration, and 'virtual' or the platform name in the description. If you charge a different rate for virtual sessions, make it a separate line type so the rate difference is visible, not buried. Clients who train both in-person and virtually on one invoice should be able to see which sessions were which." },
+    ],
+    guideSlug: "how-to-invoice-for-personal-training",
+    guideLabel: "How to invoice for personal training — sessions, packages, cancellations, and program design",
+  },
 };
 
 /** Stable ordering for the hub grid and sitemap. */
