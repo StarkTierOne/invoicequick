@@ -305,6 +305,15 @@ export const tradeSeeds: Record<string, TradeSeed> = {
       "Third-party costs — hosting / licences (at cost)",
     ],
   },
+  "pool-service": {
+    trade: "Pool Service",
+    items: [
+      "Weekly service — test, balance, skim, brush, vacuum, clean baskets (dates listed)",
+      "Filter clean — cartridge / DE grids / sand backwash",
+      "Chemical treatment — green-to-clean / algae / phosphate (product, qty)",
+      "Equipment repair — pump / heater / salt cell (model, part)",
+    ],
+  },
 };
 
 export function getTradeSeed(slug: string): TradeSeed | undefined {

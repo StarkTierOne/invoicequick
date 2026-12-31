@@ -2296,6 +2296,80 @@ export const tradeTemplates: Record<string, TradeTemplate> = {
     guideSlug: "how-to-invoice-for-garage-door-repair",
     guideLabel: "How to invoice for garage door repair — springs, service calls, parts, openers and the safety test",
   },
+
+  "pool-service": {
+    slug: "pool-service",
+    trade: "Pool Service",
+    icon: "🏊",
+    cluster: "property",
+    metaTitle: "Free Pool Service Invoice Template — Fill In & Download PDF | InvoiceQuick",
+    metaDescription:
+      "A free pool service invoice template for weekly maintenance, chemical balancing, filter cleans, openings and closings, and equipment repair. Fill in and download a professional PDF — no sign-up required.",
+    tagline:
+      "Built for weekly pool routes, seasonal openings and closings, chemical treatments, and equipment repair.",
+    intro: [
+      "Pool service runs on a route the same way lawn care does, but with a liability layer lawn care does not have: an improperly balanced pool is a health hazard, and the chemical readings you took last Tuesday are part of the proof that the pool was safe. That makes the invoice more than a bill — it is the service log the homeowner, the property manager, or the health department may ask you to produce. A one-line 'pool service — $150' invoice throws away the record you already created when you tested the water.",
+      "The second quirk is seasonality. In freeze-climate markets the revenue curve is a cliff: eight months of weekly service, then a closing, then four months of nothing unless you sell the opening and the cover. In year-round markets the curve flattens but the chemical cost swings with temperature and rain. Either way, your invoice needs to separate the recurring visit from the chemicals and repairs that vary, so the client sees a stable base and understands why a hot August bill is higher than a mild May one.",
+    ],
+    billingModel:
+      "Weekly maintenance is billed monthly — four or five visits on one invoice, one line per visit or one line covering the period. Chemical treatments, filter cleans, openings, closings, and equipment repairs are billed as separate lines on the same invoice or as a standalone invoice for large repairs. Seasonal contracts divide the annual price into equal monthly payments.",
+    lineItems: [
+      {
+        description: "Weekly service — 4 visits (dates listed): test, balance, skim, brush, vacuum, empty baskets",
+        unit: "per month or per visit",
+        note: "One monthly invoice covering the visits. List the dates so the client can reconcile against the calendar. This is also your service log.",
+      },
+      {
+        description: "Chemicals — chlorine / acid / stabilizer / phosphate remover (product, quantity)",
+        unit: "per application or per month",
+        note: "Separate from the service fee. Chemical cost swings with temperature, bather load, and rain — bundling it into the flat rate quietly eats your margin in a hot month.",
+      },
+      {
+        description: "Filter clean — cartridge rinse / DE grid teardown / sand backwash and inspect",
+        unit: "per clean",
+        note: "Frequency depends on the filter type and the pool's load. Name the filter type and what you did — 'filter clean' alone does not say whether you pulled grids or just backwashed.",
+      },
+      {
+        description: "Green-to-clean / algae treatment — shock, brush, vacuum to waste, rebalance",
+        unit: "per treatment",
+        note: "These are multi-visit recoveries with heavy chemical use. Bill them as a separate line item, not buried in the weekly service, so the client sees why this week cost more.",
+      },
+      {
+        description: "Pool opening — remove cover, fill, start equipment, clean, balance, inspect",
+        unit: "per job",
+        note: "Seasonal markets only. Scope it: does the price include the cover wash and storage, or is that separate? Put it on the invoice.",
+      },
+      {
+        description: "Pool closing — winterize lines, lower water, add winterizing chemicals, install cover",
+        unit: "per job",
+        note: "The mirror of the opening. If you are storing the client's cover or accessories, say so — it is a service and a liability.",
+      },
+      {
+        description: "Equipment repair — pump / heater / salt cell / automation (model, part #, labor hours)",
+        unit: "per repair",
+        note: "Name the equipment by brand and model, the part by number, and the labor separately. The client may need to file a warranty claim or a homeowner's insurance claim against the invoice.",
+      },
+      {
+        description: "Tile and surface cleaning — calcium / scale removal, waterline tile scrub",
+        unit: "per job or per linear foot",
+        note: "An add-on that many clients assume is included in the weekly service. Itemize it or expect the question.",
+      },
+    ],
+    gotchas: [
+      "Chemicals bundled into the flat service rate. Chemical cost varies month to month. When it is invisible inside a fixed fee, a hot summer quietly wipes your margin and you cannot explain the variance to the client.",
+      "No service dates on the monthly invoice. The client sees '$150 — pool service' and has no idea which weeks you came. Worse, the invoice is useless as a service log if anyone (a property manager, an HOA, a health inspector) asks for one.",
+      "Filter clean folded into the weekly visit. A cartridge rinse takes 15 minutes; a DE teardown takes an hour. Bill filter cleans as their own line so the client understands why a filter month costs more.",
+      "Opening and closing scope left vague. Does the opening include draining, acid-washing, and refilling? Does the closing include cover installation, or does the client handle it? If the invoice does not say, the client will assume the most generous reading.",
+      "Equipment repair with no model or part number. The client may need the invoice for a manufacturer warranty claim or a homeowner insurance claim. A line that says 'pump repair — $380' cannot support either.",
+    ],
+    faqs: [
+      { q: "What should a pool service invoice include?", a: "Your business name and contact details, any state or county pool contractor license number, the client's name and the pool's service address, a unique invoice number, the service dates covered, and itemized lines for the weekly service visits (with dates), chemicals used, filter cleans, any repairs, and seasonal work like openings and closings. End with subtotal, tax if applicable, the total, and payment terms. For recurring routes, one monthly invoice covering all visits is standard." },
+      { q: "Should I bill pool chemicals separately from the weekly service?", a: "Yes. The weekly service fee covers the labor — testing, skimming, brushing, vacuuming, and cleaning baskets. Chemicals are a variable cost that swings with water temperature, bather load, rain, and whether the pool went green. Separating them lets you hold a stable service fee while passing the chemical cost through honestly, and it lets the client see why August cost more than May." },
+      { q: "How do I bill a green pool cleanup?", a: "As a separate line item or a standalone invoice, never inside the weekly service. A green-to-clean is a multi-visit recovery — heavy shock, repeated brushing, vacuum to waste, filter cleans, and rebalancing — that uses far more chemical and labor than a routine visit. Quote it before you start, and bill the chemical and labor as separate lines so the client can see where the cost is." },
+      { q: "How do I handle pool openings and closings on the invoice?", a: "Bill each as its own line item with a clear scope. State whether the opening includes draining and acid-washing (most routine openings do not), and whether the closing includes cover installation, cover cleaning, or accessory storage. These are the two lines most likely to trigger a 'I thought that was included' dispute, so spell out what is and what is not covered." },
+      { q: "Should I include chemical readings on the pool service invoice?", a: "It is good practice to record the readings on a service ticket or in your route software and reference them on the invoice ('service log attached' or 'readings recorded in portal'). The readings are your proof that the pool was properly maintained. For commercial pools, health codes in most states require a written log of chemical readings — the invoice that references it closes the documentation loop." },
+    ],
+  },
 };
 
 /** Stable ordering for the hub grid and sitemap. */
