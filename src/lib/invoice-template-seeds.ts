@@ -305,6 +305,16 @@ export const tradeSeeds: Record<string, TradeSeed> = {
       "Third-party costs — hosting / licences (at cost)",
     ],
   },
+  "dog-grooming": {
+    trade: "Dog Grooming",
+    items: [
+      "Full groom — [breed], [size] (bath, haircut, nails, ears)",
+      "Bath and brush — [breed], [size]",
+      "De-matting surcharge — [severity: light / moderate / heavy]",
+      "Teeth brushing — add-on",
+      "De-shedding treatment — [breed], [size]",
+    ],
+  },
 };
 
 export function getTradeSeed(slug: string): TradeSeed | undefined {

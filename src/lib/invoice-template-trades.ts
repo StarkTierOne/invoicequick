@@ -2296,6 +2296,100 @@ export const tradeTemplates: Record<string, TradeTemplate> = {
     guideSlug: "how-to-invoice-for-garage-door-repair",
     guideLabel: "How to invoice for garage door repair — springs, service calls, parts, openers and the safety test",
   },
+  "dog-grooming": {
+    slug: "dog-grooming",
+    trade: "Dog Grooming",
+    icon: "🐕",
+    metaTitle: "Free Dog Grooming Invoice Template — Breed Pricing, Matting & Multi-Pet | InvoiceQuick",
+    metaDescription:
+      "A free dog grooming invoice template for groomers and mobile pet services. Itemize by breed and size, add matting surcharges, de-shedding, nail trims and teeth brushing, bill multiple pets on one invoice, then download a PDF. No sign-up.",
+    tagline:
+      "Built for groomers billing per breed and size, with every add-on, matting surcharge, and pre-existing condition on its own line.",
+    intro: [
+      "A grooming invoice is read by an owner who was not in the room when the work happened. They dropped off a matted dog and picked up a clean one, and the only account of what took place in between is the bill. If that bill says 'grooming — $120' and the owner expected $65, the conversation is about trust, not price. An itemized invoice that shows the full groom, the matting surcharge discussed at check-in, and the teeth brushing they asked for turns a surprise into a receipt the owner can check line by line.",
+      "The second thing that makes grooming different is the dog's body. Groomers handle a pet more thoroughly than most vets do on a routine visit, and they find things — lumps, hot spots, ear infections, parasites — that the owner didn't know about. A $0 information line on the invoice documenting what you found and when is both a service to the owner and protection for you. This template puts every service, every surcharge, and every observation on its own line, so the invoice is a record of the groom, not just a number.",
+    ],
+    billingModel:
+      "Per-groom at a breed-and-size-tier rate, with the base package (full groom or bath-only) as the anchor line and every add-on — nail trim, teeth brushing, ear cleaning, de-shedding, gland expression — itemized separately. Matting surcharges graded by severity (light, moderate, heavy) and documented at check-in. Mobile groomers add a flat or per-mile trip fee on its own line. Multi-pet households billed on one invoice with each pet named. Prepaid packages of 5 or 10 grooms at a discount, shown as a drawdown. Payment at pickup for retail clients; net 15 to 30 for commercial accounts (kennels, daycares, breeders).",
+    lineItems: [
+      {
+        description: "Full groom — Golden Retriever, large (bath, blow-dry, breed cut, nails, ears, sanitary)",
+        unit: "per groom, at the breed/size-tier rate",
+        note: "The base package with breed and size on the line. The owner checks this against your price list; if both match, the price is accepted without a call.",
+      },
+      {
+        description: "Bath and brush — Dachshund, small (bath, blow-dry, brush-out, nails, ears)",
+        unit: "per groom, at the bath-only rate",
+        note: "A different service at a different price from a full groom. Labeling it clearly prevents confusion about whether a haircut was included.",
+      },
+      {
+        description: "De-matting surcharge — moderate matting, chest and hindquarters, per check-in note",
+        unit: "flat or hourly surcharge, graded by severity",
+        note: "Documented at check-in with the owner's approval before work starts. The severity grade (light/moderate/heavy) and the affected areas go on the line.",
+      },
+      {
+        description: "Teeth brushing",
+        unit: "per dog, flat fee",
+        note: "A surface cleaning add-on, not a dental procedure. Some states require the distinction; stating it on the line satisfies both the owner and the rule.",
+      },
+      {
+        description: "De-shedding treatment — Husky, large (double coat)",
+        unit: "per dog, by size and coat type",
+        note: "A coat-specific treatment for heavy shedders, priced above the base groom. Naming the coat type justifies the price difference from a standard bath.",
+      },
+      {
+        description: "Pre-existing: hot spot on left hip, approx. 1 inch, noted at check-in, owner informed",
+        unit: "$0 information line",
+        note: "A dated observation on a document the owner has a copy of. Cannot be blamed on the groom after pickup.",
+      },
+      {
+        description: "Mobile trip fee — flat rate (or per-mile: 12 mi round trip @ rate)",
+        unit: "flat fee or per mile",
+        note: "Separated from the grooming price so the groom rate is comparable to a salon price and the travel cost is visible.",
+      },
+      {
+        description: "Multi-pet discount — 10% on second dog",
+        unit: "negative line, percentage of second pet's services",
+        note: "On its own line so the full rate is visible and the discount is a courtesy that can be pointed to, not a hidden rate change.",
+      },
+    ],
+    gotchas: [
+      "A matting surcharge invoiced at pickup with no check-in conversation. The owner feels ambushed, disputes the charge, and the groomer has no record that the surcharge was approved. Always document matting severity and get approval before starting.",
+      "Two dogs merged into one 'grooming' line. The owner of three dogs needs to see what each one cost, and the groomer needs the per-dog record for the next appointment.",
+      "Add-ons rolled into the base price. Teeth brushing and de-shedding vanish into a higher base rate, making the groom look overpriced and the extras invisible. Each add-on earns its own line.",
+      "No record of pre-existing conditions. A skin irritation under a mat, found after shaving, gets blamed on the groomer. A $0 line dated at check-in protects both sides.",
+      "Mobile trip fee hidden in the groom price. The owner compares your rate to a salon, sees a higher number, and picks the salon — not realizing the difference was travel. Keep the two prices apart.",
+      "Cancellation fee charged without a signed policy. The owner refuses, is right to, and the next invoice is read with suspicion. The policy must exist in writing before the first appointment.",
+    ],
+    faqs: [
+      {
+        q: "What should a dog grooming invoice include?",
+        a: "Your business name and contact details, the client's name, an invoice number and date, and one line per pet with the pet's name, breed, and size tier. Then itemize: the base groom type (full groom or bath-only), every add-on (nail trim, teeth brushing, de-shedding, gland expression), any matting surcharge with severity and location, a $0 line for pre-existing conditions or observations, a mobile trip fee if applicable, a multi-pet discount as a visible negative line, sales tax if your state requires it, the total, and your accepted payment methods.",
+      },
+      {
+        q: "How do I price dog grooming by breed?",
+        a: "Set a base rate per size tier — small (under 25 lbs), medium (25–50 lbs), large (50–90 lbs), giant (90+ lbs) — and adjust within the tier for coat type and density. A double-coated Husky takes longer than a smooth-coated Lab at the same weight. Put both the breed and the size tier on the invoice line so the owner can check it against your published price list.",
+      },
+      {
+        q: "How do I charge for matting without losing the client?",
+        a: "Document the matting at check-in, show it to the owner, explain what needs to happen and what the dog will look like, state the surcharge, and get approval before starting. Then put the surcharge on the invoice tied to that conversation: severity, location, 'per check-in note.' A surcharge discussed before the work is a price the owner agreed to; a surcharge at pickup is a surprise.",
+      },
+      {
+        q: "Should I note health issues I find during grooming?",
+        a: "Yes. A $0 information line on the invoice — 'Found during groom: small lump on right shoulder, owner advised to consult vet' — is dated, on a document the owner has, and shows you noticed and reported it. It builds trust, protects you if a pre-existing issue is blamed on the groom, and is a genuine service to the pet owner. Observe and describe; do not diagnose.",
+      },
+      {
+        q: "Is dog grooming taxable?",
+        a: "It depends on your state. Many states tax grooming as a service; others exempt services but tax product sales. Check your state's department of revenue or ask your accountant. When tax applies, show it as its own line on the invoice so the taxable amount is clear.",
+      },
+      {
+        q: "How do I invoice for mobile dog grooming?",
+        a: "The same as a salon invoice, plus a separate line for travel: 'Mobile trip fee — flat rate' or 'Travel — round trip, per mile.' Keep the grooming price and the travel charge apart so the owner can compare your grooming rate to a salon rate without the travel inflating it. If you have a minimum job total for mobile visits, state it on the estimate and the invoice.",
+      },
+    ],
+    guideSlug: "how-to-invoice-for-dog-grooming",
+    guideLabel: "How to invoice for dog grooming — breed pricing, matting surcharges, multi-pet billing and mobile trip fees",
+  },
 };
 
 /** Stable ordering for the hub grid and sitemap. */
